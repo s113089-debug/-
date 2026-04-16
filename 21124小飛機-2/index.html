@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roguelike 小飛機</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Roguelike 小飛機</h1>
+    <button id="startButton">開始遊戲</button>
+    <div class="game-container">
+        <div id="game-relative-container" style="position: relative;">
+            <canvas id="gameCanvas" width="1000" height="700"></canvas>
+        </div>
+    </div>
+    <div id="game-info">
+        <p>分數: <span id="score">0</span> 生命: <span id="lives">3</span> 等級: <span id="level">1</span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
